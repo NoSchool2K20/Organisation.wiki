@@ -1,0 +1,14 @@
+# RabbitMQ
+
+## Schéma de principe
+![schéma](https://zupimages.net/up/20/10/68n0.png)
+
+## Implémentation
+* Pour le premier sprint, aucun acquittement du traitement du message n'est produit par le destinataire a l’émetteur du message. On échangera sur l’implémentation future (ou pas) au prochain point inter intervenants.
+
+## Particularités Producteur
+* Le **producteur** doit historiser de son coté le fait que le message ait été posté et dans cas contraire pouvoir le ré-émettre
+
+## Particularités Consumer
+
+Coté channel réception, il est attendu un ack pour indiquer la bonne intégration d'un message, dans le cas contraire le message restera dans la file et sera représenté par rabbitMQ au(x) consommateur(s) de la file **(auto_ack=True interdit)**
