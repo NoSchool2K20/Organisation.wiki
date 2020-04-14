@@ -19,6 +19,7 @@ Coté channel réception, il est attendu un ack pour indiquer la bonne intégrat
 ## Format des messages rabbit d'emission d'emails
 Le service Echanges attend un format precis pour les emissions d'emails, veillez a produire un json comme suit:  
 
+```javascript
 {
     "personalizations": 
     [        
@@ -46,3 +47,4 @@ Le service Echanges attend un format precis pour les emissions d'emails, veillez
         }
     ]
 }
+```
