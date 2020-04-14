@@ -20,9 +20,11 @@ Coté channel réception, il est attendu un ack pour indiquer la bonne intégrat
 Le service Echanges attend un format precis pour les emissions d'emails, veillez a produire un json comme suit:  
 
 {
-    "personalizations": [
+    "personalizations": 
+    [        
         {
-            "to": [
+            "to": 
+            [                
                 {
                     "email": "john.doe@noschool2k20.fr",
                     "name": "John Doe"
@@ -31,11 +33,13 @@ Le service Echanges attend un format precis pour les emissions d'emails, veillez
             "subject": "Your subscription to the lesson"
         }
     ],
-    "from": {
+    "from": 
+    {
         "email": "admin@noschool2k20.fr",
         "name": "NoReply NoSchool 2K20"
     },
-    "content": [
+    "content": 
+    [        
         {
             "type": "text/plain",
             "value": "mail content..."
