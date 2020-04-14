@@ -6,7 +6,7 @@
 ## Implémentation
 * Pour le premier sprint, aucun acquittement du traitement du message n'est produit par le destinataire a l’émetteur du message. On échangera sur l’implémentation future (ou pas) au prochain point inter intervenants.
 
-L'utilisation du module [bs-amqp](https://github.com/amsross/bs-amqp-connection-manager/tree/master/examples) est privilégié pour l"émission et la réception de messages
+L'utilisation du connecteur rabbitMq [bs-amqp](https://github.com/amsross/bs-amqp-connection-manager/tree/master/examples) est privilégié pour l"émission et la réception de messages.
 
 ## Particularités Producteur
 * Le **producteur** doit historiser de son coté le fait que le message ait été posté et dans cas contraire pouvoir le ré-émettre
