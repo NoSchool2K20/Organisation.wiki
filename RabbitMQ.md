@@ -15,3 +15,28 @@ Les projets émetteurs utiliseront le routing de message: [routing js](https://w
 
 Coté channel réception, il est attendu un ack pour indiquer la bonne intégration d'un message, dans le cas contraire le message restera dans la file et sera représenté par rabbitMQ au(x) consommateur(s) de la file **(auto_ack=True interdit)**
 [Consumer Acknowledgement](https://www.rabbitmq.com/confirms.html)
+
+## Format des messages rabbit d'emission d'emails
+Le service Echanges attend un format precis pour les emissions d'emails, veillez a produire un json comme suit:
+
+`{
+  "personalizations": [
+    {
+      "to": [
+        {
+          "email": "alexis.bels@hotmail.fr",
+          "name": "Alexis Bels"
+        }
+      ],
+      "subject": "Beau Sujet"
+    }
+  ],
+  "from": {
+    "email": "alexis.bels@outlook.fr",
+    "name": "Alexis Belss"
+  },
+  "content": [{
+    "type": "text/plain",
+    "value": "corps du mail..."
+  }]
+}`
