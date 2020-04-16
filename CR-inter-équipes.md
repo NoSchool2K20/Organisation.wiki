@@ -40,11 +40,14 @@ Partie back: ça avance
 Groupe 4 (Absent en ce jour):
 
 Concernant le front, il avance, le back, nous avons commencer à adapter le git du professeur pour qu'il corrèle à notre modèle de données. La partie RabbitMQ est assez flou, nous ne savons pas ce que l'équipe qui s'en occupe nous fournira afin de gérer les assignment request (pour passer d'un rôle à un autre)
------
+
+----
 Groupe 5 (présent : Alexis, Anass):
 
 Envoie de mail via bs-axio/sendgrid OK
 Heroku start
+
+----
 
 ## 7/04/2020
 Groupe 1 - Présent: Axel Valentin Adrien 
@@ -78,6 +81,7 @@ Groupe 5 - Présent: Alexis
 Principalement rapport/ tenu de réunion
 -> attention si vous voulez tester l'envoi de mail évitez les outlooks.
 Lien de la librairie qu'on utilise avec exemples : https://github.com/amsross/bs-amqp-connection-manager/tree/master/examples
+----
 
 ##14/04/2020
 Groupe 1 - Présent: Axel Valentin Adrien 
@@ -110,5 +114,6 @@ tenu de réunion
 Objectifs : 
 
 Anass -> codez d'iteration fichier subscribers
-Reste -> Documentations
+Reste de l'équipe -> Documentations
+----
 
