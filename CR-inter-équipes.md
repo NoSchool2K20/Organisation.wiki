@@ -39,7 +39,7 @@ Groupe 3 (présent : Elise):
 ----
 Groupe 4 (Absent en ce jour):
 
-*Concernant le front, il avance
+* Concernant le front, il avance
 * le back, nous avons commencer à adapter le git du professeur pour qu'il corrèle à notre modèle de données. 
 * La partie RabbitMQ est assez flou, nous ne savons pas ce que l'équipe qui s'en occupe nous fournira afin de gérer les assignment request (pour passer d'un rôle à un autre)
 
@@ -66,21 +66,27 @@ Groupe 2 - Présent: Léa Aymerick
 
 * Utilisation de l'api equipe 1 OK
 * Attention : Composant forum et action en attente
-Reste à faire : 
+
+Objectifs : 
+
 * Réussir à parser du json pour tout affichier (voir code du prof)
 * Faire fonctionner entièrement l'API du groupe 1
 ---
 Groupe 3 - Présent: Elsa
 *  Avancé au niveau du front.
 *  En attente de la partie Back
+
 Objectifs : 
+
 *  livrer un composant à intégrer (même si toute les fonctionnalités ne sont pas encore OK)
 ----
 Groupe 4 - Présent: Christopher Thomas
 * Arthur : composant pour le groupe 2
 * Christopher et Thomas : reprise du code du prof
 * Nicolas : hébergement 
-* Objectifs : crypter le mdp/ générer le token au front 
+
+Objectifs : 
+* crypter le mdp/ générer le token au front 
 ----
 Groupe 5 - Présent: Alexis 
 * Principalement rapport/ tenu de réunion
@@ -95,12 +101,15 @@ Groupe 1 - Présent: Axel Valentin Adrien
 * RabbitMQ commencé
 
 Objectifs : 
+
 * commencer le rapport + test non régression
 ---
 Groupe 2 - Présent: Léa Aymerick
 * Affichage avancé , json parsé 
 * attente de la route de grp 1
+
 Objectifs : 
+
 * attente des autres groupes
 ---
 Groupe 3 - Présent: Timothey Lucas
@@ -115,6 +124,7 @@ Groupe 4 - Présent: Christopher Thomas
 * route de validation token ok 
 
 Objectifs: 
+
 * RabbitMQ
 ----
 Groupe 5 - Présent: Alexis Edouard Anass
