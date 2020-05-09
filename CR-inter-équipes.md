@@ -17,6 +17,7 @@ Des channels Slack techniques ont été crées pour que les intervenants puisse 
 * Equipe 5 : Push Conf Rabbit / Espace Slack / Consommation du file Hello World.
 
 ## 31/03/2020
+
 Groupe 1 (présent : Valentin) :
 
 * Mise en place de controlleur
@@ -52,6 +53,7 @@ Groupe 5 (présent : Alexis, Anass):
 ----
 
 ## 7/04/2020
+
 Groupe 1 - Présent: Axel Valentin Adrien 
 * Reprise du projet du prof
 * Fin de la gestion de cours et module des parcours de formation
@@ -95,37 +97,31 @@ Lien de la librairie qu'on utilise avec exemples : https://github.com/amsross/bs
 ----
 
 ## 14/04/2020
+
 Groupe 1 - Présent: Axel Valentin Adrien 
 * Retour du groupe 1 : Path sur recuperation de titres 
 * Pas de retour de bug
 * RabbitMQ commencé
 
-Objectifs : 
+* Objectifs : commencer le rapport + test non régression
+----
 
-* commencer le rapport + test non régression
----
 Groupe 2 - Présent: Léa Aymerick
 * Affichage avancé , json parsé 
 * attente de la route de grp 1
-
-Objectifs : 
-
-* attente des autres groupes
+* Objectifs : Intégration des autres projets
 ---
 Groupe 3 - Présent: Timothey Lucas
 * back : bien avancé -> partie API ok  (likes , insert/modif) 
-* modif a faire sur les likes
+* modification à faire sur les likes
 
-Objectifs : 
-* Voir pour règler le soucis sur le format dates
+* Objectifs : Voir pour règler le soucis sur le format dates
 ----
 Groupe 4 - Présent: Christopher Thomas
-* cryptage mdp / générer token jwt OK
+* cryptage mdp / générer token jwt ok
 * route de validation token ok 
 
-Objectifs: 
-
-* RabbitMQ
+* Objectifs: RabbitMQ
 ----
 Groupe 5 - Présent: Alexis Edouard Anass
 * tenu de réunion
@@ -133,6 +129,131 @@ Groupe 5 - Présent: Alexis Edouard Anass
 Objectifs : 
 
 * Anass -> codez d'iteration fichier subscribers
-* Reste de l'équipe -> Documentations
+* Reste -> Documentations
+
 ----
 
+## 21/04/2020
+
+Groupe 1 - Présent: Valentin Adrien Axel
+* Intégration continue avec travis + tests avec collection postman + route pour rechercher des cours ok
+* RabbitMQ -> Notification OK sur la queue
+
+* Blocage : Pas de route sur laquelle on peut taper (Attente du groupe 4)
+
+* Objectifs : Deployer avec travis
+* Notification complète
+---
+Groupe 2 - Présent: Léa Axelle
+
+* Utilisation de la route + amélioration affichage
+* Attente formulaire connexion + forum 
+
+* Objectifs : Intégration forum groupe 3 / Intégration de la page de connexion/inscription groupe 4
+
+---
+Groupe 3 - Présent: Timothey Lucas Elise
+
+* Problème de la semaine dernière OK. 
+* Commencer le deployement sans travis 
+* front : design pret
+
+* Objectifs:  Brancher back front / deployement
+----
+Groupe 4 - Présent: Christopher Thomas Nicolas Arthur
+
+* Composant ok connexion / inscription 
+* Message rabbitOK
+* Deployer leurs services sur clever
+
+* Objectifs: Gestion de la clé sur clever
+* travis
+
+----
+Groupe 5 - Présent: Alexis Anass
+
+* Travail sur le CSV
+* Reunion
+
+* Objectifs :  Review de code / intégration 
+* Objets des différents email à donner
+
+----
+
+##28/04/2020
+
+Groupe 1 - Présent: Adrien Axel Valentin
+* Deploiement continue de travis -> suspendu
+*gitlab CI CD
+* rabbitmq 2eme queue bientot ok
+* mise en place de l'authent
+
+* Blocage : travis
+
+* Objectifs : authentification sur toute les routes et finir rabbitmq
+---
+Groupe 2 - Présent: Axelle Lea
+* Inclure le module connect/authent
+
+* Blocage :
+* décodage token en b64 -> voir avec valentin 
+
+* Objectifs : deploiement / test / intégration grp 3
+---
+Groupe 3 - Présent: Elise / Elsa / Lucas / Tim 
+
+* front: nickel
+* back : ok 
+
+* Blocage : jsx2 -> jsx3 // travis
+
+* Objectifs:  jsx3 + deploi + doc + verif token jwt
+----
+Groupe 4 - Présent: Christopher Thomas 
+* composant ok 
+* route elevation ok 
+* format de payload 
+* Blocage : CI / CD
+
+* Objectifs : gestion des erreurs dans l'api
+----
+Groupe 5 - Présent: Alexis
+
+* Blocage : Travis
+
+* Objectifs : Travis et rapport
+----
+
+##05/05/2020
+
+* Groupe 1 - Présent: Adrien Axel Valentin
+* Tout est fini , il reste la recette et le rapport.
+
+* Objectifs : recette et rapport
+---
+Groupe 2 - Présent: Axelle Lea Aymerick
+* Intégration avec le groupe 3 en cours 
+
+* Blocage : Problème sur le token -> n'arrive pas à décoder
+* Objectifs : Résoudre le problème du token + intégration partie équipe 3
+---
+Groupe 3 - Présent: Elise Tim lukas
+* front : From scratch en jsx3.
+* back : Problème au niveau intégration avec travis -> circle ci avec deploy clever cloud. test back ok.
+
+* Objectifs: Mettre en place le refresh.
+----
+Groupe 4 - Présent: Christopher Thomas Nicolas Arthur
+* code en prod ok.
+
+* Objectifs : rajouter des users avec chaque roles + circle ci ou travis.
+----
+Groupe 5 - Présent: Alexis
+* Tenu de réunion et rapport
+* Objectifs :
+* Code: Générer le CSV a la reception des messages
+* Code: consommer le csv mensuel pour envoyer des mails (construction du json a partir du CSV)
+* deploy: passer des parametres au code: apikey sendgrid
+* deploy: CI travis
+* Rapport à finir.
+----
