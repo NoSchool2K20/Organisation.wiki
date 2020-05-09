@@ -18,6 +18,8 @@ Des channels Slack techniques ont été crées pour que les intervenants puisse 
 * Equipe 4 : Connexion bdd Postgres + Lib ocaml.
 * Equipe 5 : Push Conf Rabbit / Espace Slack / Consommation du file Hello World.
 
+----
+
 ## 31/03/2020
 
 Groupe 1 (présent : Valentin) :
