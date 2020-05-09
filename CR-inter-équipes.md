@@ -180,7 +180,7 @@ Groupe 5 - Présent: Alexis Anass
 
 ----
 
-##28/04/2020
+## 28/04/2020
 
 Groupe 1 - Présent: Adrien Axel Valentin
 * Deploiement continue de travis -> suspendu
@@ -224,7 +224,7 @@ Groupe 5 - Présent: Alexis
 * Objectifs : Travis et rapport
 ----
 
-##05/05/2020
+## 05/05/2020
 
 * Groupe 1 - Présent: Adrien Axel Valentin
 * Tout est fini , il reste la recette et le rapport.
