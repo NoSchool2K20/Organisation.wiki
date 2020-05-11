@@ -52,9 +52,12 @@ Le service Echanges attend un format precis pour les emissions d'emails, veillez
 ```
 
 Ce schéma est issue du schéma complexe requis pour utiliser l'api SendGrid.
+La documentation SendGrid est disponible [ici](https://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/index.html)
 
-### Identifiants RabbitMQ & SendGrid
+## Identifiants RabbitMQ & SendGrid
 
 Les identifiants RabbitMQ sont disponibles sur le channel Annonce du discord dans les messages épinglés.
+
 Les identifiants Sendgrid sont disponibles sur le channel Equipe5 du discord dans les messages épinglés.
+
 En cas de besoin, Merci de contacter Alexis ou Mathieu. 
